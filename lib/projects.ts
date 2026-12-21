@@ -56,7 +56,7 @@ export const projects: Project[] = [
     period: "Oct 2026 - Present",
     tag: "Distributed Systems",
     blurb:
-      "Raft assumes every node tells the truth. One forged acknowledgment is enough to make a leader commit an entry that no majority holds. So after building Raft from scratch, I extended it with Byzantine fault tolerance: every message is signed with a Schnorr-based scheme (Ed25519) and agreement runs through PBFT, so a cluster of 3f+1 nodes still reaches the same answer when f of them crash, fall behind, or lie.",
+      "Raft assumes every node tells the truth. One forged acknowledgment is enough to make a leader commit an entry that no majority holds. So after building Raft from scratch, I extended it with Byzantine fault tolerance: every message is cryptographically signed and agreement runs through PBFT, so a cluster of 3f+1 nodes still reaches the same answer when f of them crash, fall behind, or lie.",
     highlights: [
       "Implemented Raft in Python with exactly-once writes and linearizable reads over gRPC and Protocol Buffers, reaching a 936 ms median leader failover.",
       "Added a PBFT path with Schnorr-signed (Ed25519) messages, view changes, and checkpoints, where a replica drops anything that fails the signature check and refuses state from a liar.",

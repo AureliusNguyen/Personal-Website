@@ -55,11 +55,10 @@
    Dark mode: "Jade Felt". next-themes puts `.dark` on the same <html> that
    carries data-site, hence the compound selector.
 
-   Jade sits near hue 165 and crimson near 25 - far enough apart to read as
-   two deliberate colours rather than one muddy wash, and the pairing keeps a
-   line back to the v1 site's poker-table idea of red on green felt.
+   Jade owns the surfaces and a lighter mint green is the accent: a tint
+   close to the jade hue, so it reads as the lit part of the same felt. Light
+   mode keeps the red.
 
-   Green owns the surfaces and crimson is the only hot colour, so it leads.
    The edges are warm copper rather than bone: a near-white border cannot stay
    black (2px of black on a dark page is invisible and throws away the
    neobrutalist hard edge, which IS the style), but near-white reads cold and
@@ -74,10 +73,10 @@
   --foreground: oklch(96% 0.01 165);
   --foreground-muted: oklch(81% 0.026 168);
 
-  --main: oklch(65% 0.225 25);
+  --main: #62c2a4;
   --main-foreground: oklch(0% 0 0);
 
-  /* Medium copper. Warm and metallic without competing with the crimson. */
+  /* Medium copper. Warm and metallic without competing with the mint. */
   --border: oklch(72% 0.105 52);
   --ring: oklch(72% 0.105 52);
   --overlay: oklch(0% 0 0 / 0.8);

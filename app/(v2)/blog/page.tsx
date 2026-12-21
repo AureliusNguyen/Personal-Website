@@ -30,7 +30,7 @@ export default function BlogPage() {
     <>
       <PageHeader
         title="Blog"
-        lede="Notes on what I learned, built,and thought about. All written without AI."
+        lede="Notes on what I learned, built, and thought about. All written without AI."
       />
 
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
