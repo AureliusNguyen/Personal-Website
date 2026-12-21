@@ -1,7 +1,10 @@
 // Education, expertise, and work/research history.
-// Source of record: docs/Leo_Nguyen_Resume.pdf (latest revision).
+// Source of record: docs/Leo_Nguyen_SWE_Resume.pdf (latest revision).
 
 export const expertise = [
+  "Distributed Systems",
+  "Fault Tolerance & Failure Recovery",
+  "Consensus Protocols",
   "Agentic Systems",
   "Retrieval-Augmented Generation",
   "Machine Learning",
@@ -31,7 +34,7 @@ export const education = {
   degree: "Integrated BS / MS in Computer Science",
   school: "University of Minnesota, Twin Cities",
   location: "Minneapolis, MN",
-  gpa: "3.8 / 4.0",
+  gpa: "3.7 / 4.0",
   period: "May 2023 - May 2028",
 };
 
@@ -49,22 +52,23 @@ export type Experience = {
 export const experiences: Experience[] = [
   {
     id: "canaan",
-    period: "June 2026 - Present",
-    title: "Agentic Systems Architect",
+    period: "June 2026 - Sep 2026",
+    title: "AI Software Engineer Intern",
     org: "Canaan Group",
     location: "Richmond, Canada",
     points: [
-      "Own end-to-end delivery of a conversation-extraction AI sales app (React Native, Cloudflare R2, LangGraph), cutting rep data entry from 3 hours per week to sub-30-second reviews, capturing 5x more missing customer fields in the CRM, and replacing the Salesforce workflow for $40K/year in license savings.",
+      "Owned end-to-end delivery of a conversation-extraction AI sales app (React Native, Cloudflare R2, LangGraph), cutting rep data entry from 2 hours per week to sub-30-second reviews, capturing 5x more missing customer fields in the CRM, and replacing the Salesforce workflow for $40K/year in license savings.",
       "Led the company's agentic transformation by building a semantic knowledge base RAG pipeline on AWS Bedrock that integrates with the CRM, letting AI agents propose follow-ups, surface revenue opportunities, and flag shipment and customs anomalies at 90%+ extraction accuracy while cutting missed follow-ups by 40%.",
-      "Operate forward-deployed across sales, engineering, marketing, and the executive team to scope, pilot, and productize the platform as a freemium App Store SaaS projecting $75K first-year ARR.",
+      "Operated forward-deployed across sales, engineering, marketing, and the executive team to scope, pilot, and productize the platform as a freemium App Store SaaS.",
     ],
   },
   {
     id: "ai-researcher",
     period: "Jan 2026 - Present",
-    title: "AI Researcher",
-    org: "UMN Distributed Systems Lab",
+    title: "Research Contributor",
+    org: "UMN Distributed Machine Learning Systems Lab",
     location: "Minneapolis, MN · NSF-funded ($1.1M)",
+    link: "https://seed-vt.github.io/FLTest/",
     points: [
       "Contribute to a $1.1M NSF-funded project on privacy-preserving federated learning, helping build tools that evaluate whether AI systems can protect sensitive data while staying robust under attack.",
       "Developed modular attack and defense plugins that let researchers test new privacy and security scenarios without rewriting the training system, reducing experiment setup from 3 days to 1 hour.",

@@ -8,7 +8,9 @@ import type { Project } from "@/lib/projects";
 
 // Only local screenshots are used. Several projects carry generic Unsplash
 // URLs as filler; a stock photo of a stethoscope tells a recruiter nothing,
-// so those cards run text-only instead.
+// so those cards show the placeholder cover instead.
+const PLACEHOLDER_COVER = "/images/placeholder-cover.png";
+
 function localImage(project: Project) {
   return project.image?.startsWith("/") ? project.image : undefined;
 }
@@ -54,7 +56,8 @@ export function ProjectCard({
   project: Project;
   featured?: boolean;
 }) {
-  const image = localImage(project);
+  const cover = localImage(project);
+  const image = cover ?? PLACEHOLDER_COVER;
 
   // Nothing public to click means the work is not shipped yet. Derived rather
   // than hand-maintained so a project cannot claim to be done while offering
@@ -75,32 +78,43 @@ export function ProjectCard({
           featured ? "sm:flex-row" : "",
         ].join(" ")}
       >
-        {image && (
-          <div
-            className={[
-              "relative border-border bg-background",
-              featured
-                ? "aspect-[16/10] border-b-2 sm:aspect-auto sm:w-1/2 sm:border-b-0 sm:border-r-2"
-                : "aspect-[16/10] border-b-2",
-            ].join(" ")}
-          >
-            <Image
-              src={image}
-              alt={project.imageAlt ?? `${project.title} screenshot`}
-              fill
-              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 600px"
-              // Anchor top-left. On the featured card the image column stretches
-              // to match the text column, and a centred crop cuts the title off
-              // the left edge once the disclosure is open.
-              className="object-cover object-left-top"
-            />
-          </div>
-        )}
+        <div
+          className={[
+            "relative border-border bg-background",
+            featured
+              ? "aspect-[16/10] border-b-2 sm:aspect-auto sm:w-1/2 sm:border-b-0 sm:border-r-2"
+              : "aspect-[16/10] border-b-2",
+          ].join(" ")}
+          style={
+            project.imageLetterbox
+              ? { backgroundColor: project.imageLetterbox }
+              : undefined
+          }
+        >
+          <Image
+            src={image}
+            // The placeholder is decorative, so it stays out of the
+            // accessibility tree.
+            alt={cover ? (project.imageAlt ?? `${project.title} screenshot`) : ""}
+            fill
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 600px"
+            // Anchor top-left. On the featured card the image column stretches
+            // to match the text column, and a centred crop cuts the title off
+            // the left edge once the disclosure is open.
+            className={
+              project.imageLetterbox
+                ? "object-contain"
+                : cover && !project.imageCentered
+                  ? "object-cover object-left-top"
+                  : "object-cover"
+            }
+          />
+        </div>
 
         <div
           className={[
             "flex flex-1 flex-col gap-3 p-5",
-            image && featured ? "sm:p-6" : "",
+            featured ? "sm:p-6" : "",
           ].join(" ")}
         >
           <div className="flex flex-wrap items-center gap-2">

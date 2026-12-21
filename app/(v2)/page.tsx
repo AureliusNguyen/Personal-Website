@@ -9,9 +9,8 @@ import { projects, type Project } from "@/lib/projects";
 import { hasResume } from "@/lib/resume";
 
 // Ids, so a project that gets commented out of lib/projects.ts simply drops
-// off the home page instead of crashing it. NeuroScan takes the third slot
-// while D7 is hidden.
-const FEATURED = ["l33t-kv", "zk-fl-medical", "brain-tumor"];
+// off the home page instead of crashing it.
+const FEATURED = ["graft", "l33t-kv", "godpherhack"];
 
 export default function Home() {
   const featured = FEATURED.map((id) =>
@@ -41,7 +40,7 @@ export default function Home() {
             {/* text-balance evens the line lengths. Without it a max-width
                 cap leaves a short final line hanging to the right. */}
             <p className="mt-6 max-w-[46ch] text-balance text-lg leading-relaxed text-foreground-muted">
-              I build agentic systems for both enterprise internal and customer-facing use cases. I also do research on agents verifiability, security, and governance.
+              I build and research distributed systems, with a focus on fault tolerance and failure recovery. I also ship agentic systems for enterprise and customer-facing use cases.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
@@ -106,7 +105,7 @@ export default function Home() {
       <section className="border-y-2 border-border bg-main">
         <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16">
           <p className="max-w-[38ch] text-2xl leading-tight text-main-foreground sm:text-3xl lg:text-4xl">
-            <span className="font-heading">Right now</span> I am architecting agentic systems at Canaan Group: RAG-backed agents that propose follow-ups, surface revenue, and flag anomalies inside a live CRM.
+            <span className="font-heading">Right now</span> I am working on distributed systems that stay correct when things go wrong: fault tolerance, failure recovery, and what it takes to trust a system after it breaks.
           </p>
           <Link
             href="/about"

@@ -16,9 +16,7 @@ export function PageHeader({
           {title}
         </h1>
         {lede && (
-          // text-balance rather than a bare max-width: the cap alone leaves a
-          // short trailing line hanging right, which reads as a broken wrap.
-          <p className="mt-4 max-w-[60ch] text-balance text-base text-foreground-muted sm:text-lg">
+          <p className="mt-4 text-base text-foreground-muted sm:text-lg">
             {lede}
           </p>
         )}

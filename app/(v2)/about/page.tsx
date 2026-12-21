@@ -66,17 +66,10 @@ export default function AboutPage() {
             </section>
 
             <section>
-              <h2 className="text-2xl">In short</h2>
-              <div className="mt-4 space-y-3">
-                {profile.summary.map((line) => (
-                  <p
-                    key={line}
-                    className="max-w-[60ch] text-pretty leading-relaxed text-foreground-muted"
-                  >
-                    {line}
-                  </p>
-                ))}
-              </div>
+              <h2 className="text-2xl">Bio</h2>
+              <p className="mt-4 leading-relaxed text-foreground-muted">
+                {profile.bio}
+              </p>
             </section>
           </div>
 

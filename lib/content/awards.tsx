@@ -30,6 +30,7 @@ export const hackathonPlacements = [
 ];
 
 export const otherAwards = [
+  "1st / 40 Distributed KV Store Design Competition",
   "$2K Undergraduate Research Award",
   "$60K UMN Global Excellence Scholarship",
 ];

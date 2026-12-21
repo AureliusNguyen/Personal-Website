@@ -7,7 +7,7 @@ import { projects } from "@/lib/projects";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Verification platforms, zero-knowledge federated learning, a from-scratch key-value store, and shipped AI products.",
+    "Raft consensus from scratch, a first-place key-value store, a CTF investigation agent, and shipped AI products.",
   alternates: { canonical: "/projects" },
 };
 

@@ -85,6 +85,7 @@ export const infraDevops: Skill[] = [
   { name: "Nginx", icon: "devicon-nginx-original colored" },
   { name: "PostgreSQL", icon: "devicon-postgresql-plain colored" },
   { name: "Apache Kafka", icon: "devicon-apachekafka-original" },
+  { name: "gRPC", icon: FaNetworkWired, isReactIcon: true },
   { name: "PySpark", icon: "devicon-apachespark-original colored" },
   { name: "Grafana", icon: SiGrafana, isReactIcon: true },
   { name: "Prometheus", icon: SiPrometheus, isReactIcon: true },
